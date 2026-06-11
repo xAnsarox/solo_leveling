@@ -1,0 +1,25 @@
+name: fitaku
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  cloud_firestore: ^6.1.3
+  firebase_auth: ^6.1.4
+  fl_chart: ^0.66.0
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.1
+  firebase_storage: ^13.3.0
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
